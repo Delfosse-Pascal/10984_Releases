@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "audit_date": "2026-06-01",
+    "source": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index_links.js",
+    "all_verified_http_200": true
+  },
+  "entries": [
+    {"label": "Accueil",         "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "status": 200, "source": "racine"},
+    {"label": "Menu Rapide",     "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "status": 200, "source": "fallback racine (aucun match index_links.js)"},
+    {"label": "Aleatoire",       "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html",            "status": 200, "source": "match index_links.js"},
+    {"label": "Mes Bannieres",   "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html",  "status": 200, "source": "match index_links.js"},
+    {"label": "Musique Pascal",  "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html",         "status": 200, "source": "match index_links.js"},
+    {"label": "Menu Sociaux",    "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html",              "status": 200, "source": "match index_links.js"},
+    {"label": "Mon Arts",        "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html",     "status": 200, "source": "match index_links.js"},
+    {"label": "Video en ligne",  "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html",           "status": 200, "source": "match index_links.js"},
+    {"label": "Clips Video",     "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html",              "status": 200, "source": "match index_links.js"},
+    {"label": "Folie De Pascal", "href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Index_De_Folie_De_Pascal/index.html", "status": 200, "source": "match index_links.js"},
+    {"label": "Illution Optique","href": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html",   "status": 200, "source": "match index_links.js"}
+  ]
+}
